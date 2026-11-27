@@ -1,7 +1,7 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
   wokwi_id:     481767137105960961
-  title:        "ttsky26e-um-pettit-microsnake"      # Project title
+  title:        "tt-um-pettit-microsnake"      # Project title
   author:       "Ken Pettit"      # Your name
   discord:      "busy_courgette_50064"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "An LED snake in a micro tile"
